@@ -295,13 +295,13 @@ export const ACHIEVEMENTS: AchievementItem[] = [
 export const CREATIONS: CreationProject[] = [
   {
     id: "clinova-qms",
-    code: "PRJ-01 // CLINICAL HOUSE",
+    code: "PRJ-01 // SGC ISO 9001",
     title: "CLINOVA QMS",
     category: "SISTEMA INTEGRAL DE GESTIÓN Y CALIDAD",
-    status: "EN VIVO",
+    status: "DEMO EN VIVO",
     year: "2026",
     summary:
-      "Sistema institucional de Gestión Documental SGC, Talento Humano y Control de Calidad y Habilitación en producción para IPS Clinical House.",
+      "Sistema institucional de Gestión Documental SGC, Talento Humano y Semaforización de cumplimiento ISO 9001. Incluye demo interactiva anonimizada y enlace al portal en producción.",
     architectureNote:
       "API REST en Java 21 + Spring Boot 3 asegurada con Spring Security JWT, persistencia PostgreSQL y frontend React con control de versiones ISO 9001.",
     technologies: [
@@ -311,9 +311,9 @@ export const CREATIONS: CreationProject[] = [
       "React",
       "PostgreSQL",
     ],
-    liveUrl: "https://clinova.clinicalhouse.co/",
-    displayUrl: "clinova.clinicalhouse.co",
-    liveLabel: "VER EN VIVO",
+    liveUrl: "/demo/clinova",
+    displayUrl: "clinova-sgc // demo interactiva",
+    liveLabel: "PROBAR DEMO",
     previewImage: "/previews/clinova.png",
     supportsLiveIframe: true,
     blueprintVariant: "qms",
