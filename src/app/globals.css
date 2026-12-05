@@ -1,0 +1,159 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-hud-void: #050507;
+  --color-hud-bg: #070709;
+  --color-hud-panel: #0d0c0e;
+  --color-hud-crimson: #e84a4a;
+  --color-hud-muted: #a1a1aa;
+  --color-hud-emerald: #34d399;
+  --color-hud-amber: #fbbf24;
+  --font-display: var(--font-chakra-petch), "Chakra Petch", sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", monospace;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #070709;
+  color: #f4f4f5;
+  font-family: var(--font-chakra-petch), sans-serif;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(232, 74, 74, 0.35);
+  color: #ffffff;
+}
+
+.clip-chamfer-sm {
+  clip-path: polygon(
+    0 0,
+    calc(100% - 8px) 0,
+    100% 8px,
+    100% 100%,
+    8px 100%,
+    0 calc(100% - 8px)
+  );
+}
+
+.clip-chamfer-md {
+  clip-path: polygon(
+    0 0,
+    calc(100% - 14px) 0,
+    100% 14px,
+    100% 100%,
+    14px 100%,
+    0 calc(100% - 14px)
+  );
+}
+
+.clip-chamfer-btn {
+  clip-path: polygon(
+    0 0,
+    calc(100% - 12px) 0,
+    100% 12px,
+    100% 100%,
+    0 100%
+  );
+}
+
+.clip-chamfer-tab {
+  clip-path: polygon(
+    10px 0,
+    100% 0,
+    100% 100%,
+    0 100%,
+    0 10px
+  );
+}
+
+.hud-grid-overlay {
+  background-image:
+    linear-gradient(to right, rgba(232, 74, 74, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(232, 74, 74, 0.055) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.hud-scanlines {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.025) 0px,
+    rgba(255, 255, 255, 0.025) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+}
+
+.hud-vignette {
+  background: radial-gradient(
+    circle at 50% 45%,
+    transparent 35%,
+    rgba(5, 5, 7, 0.72) 100%
+  );
+}
+
+.hud-scrollbar::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.hud-scrollbar::-webkit-scrollbar-track {
+  background: #070709;
+}
+
+.hud-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(232, 74, 74, 0.45);
+}
+
+.hud-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #e84a4a;
+}
+
+@keyframes hudSpinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes hudSpinReverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes hudScanVertical {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(420%);
+  }
+}
+
+.animate-hud-spin {
+  animation: hudSpinSlow 28s linear infinite;
+}
+
+.animate-hud-spin-reverse {
+  animation: hudSpinReverse 19s linear infinite;
+}
+
+.animate-hud-scan {
+  animation: hudScanVertical 3.8s linear infinite;
+}
