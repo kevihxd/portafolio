@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 2 140 156" fill="none">
+  <polygon
+    points="80,10 142,45 142,115 80,150 18,115 18,45"
+    fill="#0D0C0E"
+    stroke="#E84A4A"
+    stroke-width="4"
+    stroke-linejoin="miter"
+  />
+  <polygon
+    points="80,24 130,52 130,108 80,136 30,108 30,52"
+    stroke="#E84A4A"
+    stroke-width="2"
+    stroke-dasharray="7 6"
+    stroke-opacity="0.55"
+  />
+  <path
+    d="M49 54 V106 M49 80 L78 54 M62 69 L81 106"
+    stroke="#F4F4F5"
+    stroke-width="8"
+    stroke-linecap="square"
+    stroke-linejoin="miter"
+  />
+  <path
+    d="M97 54 L118 80 L97 106"
+    stroke="#E84A4A"
+    stroke-width="8"
+    stroke-linecap="square"
+    stroke-linejoin="miter"
+  />
+  <circle cx="80" cy="10" r="6" fill="#34D399" />
+  <circle cx="80" cy="150" r="6" fill="#E84A4A" />
+</svg>
